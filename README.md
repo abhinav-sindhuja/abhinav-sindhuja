@@ -90,43 +90,44 @@ maintainability of software.
 
 **NumPy · pandas · scikit-learn · TensorFlow · PyTorch · Jupyter**
 
-## ☁️ Cloud Platforms
+## ☁️ Cloud Engineering
 
-### Amazon Web Services
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1600&color=38BDF8&center=true&vCenter=true&width=650&lines=Amazon+Web+Services+%7C+Microsoft+Azure;Compute+%7C+Storage+%7C+Networking;Application+Delivery+%7C+Monitoring" alt="Animated cloud engineering introduction" />
+
+</div>
+
+### 🟠 Amazon Web Services
 
 <p>
-  <img src="https://skillicons.dev/icons?i=aws&theme=dark" alt="Amazon Web Services" />
+  <img src="https://skillicons.dev/icons?i=aws&theme=dark" alt="AWS" />
 </p>
 
-| Area | Services |
-| :--- | :--- |
-| 💻 Compute | EC2 · Lambda · Elastic Beanstalk |
-| 📦 Storage | S3 · EBS · EFS |
-| 🗄️ Databases | RDS · Aurora · DynamoDB · ElastiCache |
-| 🌐 Networking & Delivery | VPC · Route 53 · CloudFront · API Gateway · Elastic Load Balancing |
-| 📈 Scaling | EC2 Auto Scaling |
-| 🐳 Containers | ECR · ECS · EKS · AWS Fargate |
-| 📨 Messaging & Events | SQS · SNS · EventBridge |
-| 🔐 Security | IAM · Secrets Manager · KMS · Certificate Manager · WAF |
-| 📊 Monitoring & Operations | CloudWatch · CloudTrail · Systems Manager |
-| 🏗️ Infrastructure | CloudFormation |
-| 🤖 AI & ML | Amazon Bedrock · Amazon SageMaker |
+<p>
+  <img src="https://img.shields.io/badge/EC2-232F3E?style=for-the-badge" alt="EC2" />
+  <img src="https://img.shields.io/badge/S3-232F3E?style=for-the-badge" alt="S3" />
+  <img src="https://img.shields.io/badge/Lambda-232F3E?style=for-the-badge" alt="Lambda" />
+  <img src="https://img.shields.io/badge/RDS-232F3E?style=for-the-badge" alt="RDS" />
+  <img src="https://img.shields.io/badge/EKS-232F3E?style=for-the-badge" alt="EKS" />
+  <img src="https://img.shields.io/badge/CloudWatch-232F3E?style=for-the-badge" alt="CloudWatch" />
+  <img src="https://img.shields.io/badge/Bedrock-232F3E?style=for-the-badge" alt="Bedrock" />
+</p>
 
-### Microsoft Azure
+### 🔷 Microsoft Azure
 
 <p>
   <img src="https://skillicons.dev/icons?i=azure&theme=dark" alt="Microsoft Azure" />
 </p>
 
-| Area | Services |
-| :--- | :--- |
-| 💻 Compute & Applications | Virtual Machines · App Service · Azure Functions |
-| 📦 Storage | Blob Storage |
-| 🗄️ Databases | Azure SQL Database · Azure Cosmos DB |
-| 🐳 Containers | Azure Kubernetes Service · Azure Container Registry |
-| 🔐 Security & Identity | Azure Key Vault · Microsoft Entra ID |
-| 📊 Monitoring | Azure Monitor · Application Insights |
-| 🚀 Development & Delivery | Azure DevOps · Azure Pipelines · Azure Repos |
+<p>
+  <img src="https://img.shields.io/badge/App_Service-0078D4?style=for-the-badge" alt="Azure App Service" />
+  <img src="https://img.shields.io/badge/Functions-0078D4?style=for-the-badge" alt="Azure Functions" />
+  <img src="https://img.shields.io/badge/Blob_Storage-0078D4?style=for-the-badge" alt="Azure Blob Storage" />
+  <img src="https://img.shields.io/badge/AKS-0078D4?style=for-the-badge" alt="Azure Kubernetes Service" />
+  <img src="https://img.shields.io/badge/Key_Vault-0078D4?style=for-the-badge" alt="Azure Key Vault" />
+  <img src="https://img.shields.io/badge/Azure_DevOps-0078D4?style=for-the-badge" alt="Azure DevOps" />
+</p>
 
 ## 🔧 Build, Delivery & Collaboration
 
@@ -145,21 +146,108 @@ maintainability of software.
 
 ## 🧩 Engineering Approach
 
+**Understand the requirement → Design clearly → Build carefully → Verify → Improve**
+
+```mermaid
+flowchart LR
+    A["🎯 Requirements"] --> B["🧭 Design"]
+    B --> C["💻 Implementation"]
+    C --> D["🧪 Verification"]
+    D --> E["🚀 Delivery"]
+    E --> F["📊 Observe & Improve"]
+    F --> B
+
+    classDef step fill:#0f172a,stroke:#38bdf8,color:#e2e8f0,stroke-width:2px;
+    class A,B,C,D,E,F step;
+```
+
 | Principle | How I apply it |
 | :--- | :--- |
-| 🎯 Understand the requirement | Connect technical decisions to the business problem |
-| 🧱 Keep responsibilities clear | Build focused components and maintainable services |
-| 🔗 Design dependable integrations | Validate inputs and handle failures consistently |
-| 🗃️ Respect the data | Consider integrity, query efficiency, and access controls |
-| 🔍 Verify changes | Review behaviour and run checks appropriate to the work |
-| 📖 Make maintenance easier | Document important decisions and non-obvious behaviour |
+| 🎯 Purpose | Connect technical decisions to business requirements |
+| 🧱 Structure | Keep components focused and responsibilities clear |
+| 🔐 Security | Validate inputs and respect access boundaries |
+| 🗃️ Data | Consider integrity, query efficiency, and consistency |
+| 🔍 Quality | Review behaviour and verify meaningful changes |
+| 📖 Maintainability | Document important decisions and simplify where practical |
+
+### 🏗️ Application Architecture
+
+An illustrative view of how the technologies in my stack can fit together.
+
+```mermaid
+flowchart TD
+    UI["🎨 Web Interface<br/>React / Angular"]
+    API["⚙️ Backend APIs<br/>Spring Boot / Django"]
+    SQL["🗄️ Relational Data<br/>PostgreSQL / MySQL"]
+    DOC["📦 Document Data<br/>MongoDB"]
+    EXT["🔌 External Services"]
+    CLOUD["☁️ Hosting & Operations<br/>AWS / Azure"]
+
+    UI -->|"HTTPS / REST"| API
+    API --> SQL
+    API --> DOC
+    API --> EXT
+    CLOUD -.->|"Hosts & monitors"| UI
+    CLOUD -.->|"Hosts & monitors"| API
+
+    classDef app fill:#0f172a,stroke:#38bdf8,color:#e2e8f0;
+    classDef data fill:#0f172a,stroke:#34d399,color:#e2e8f0;
+    classDef infra fill:#0f172a,stroke:#a78bfa,color:#e2e8f0;
+
+    class UI,API,EXT app;
+    class SQL,DOC data;
+    class CLOUD infra;
+```
 
 ## 🏗️ Projects & Contributions
 
-My GitHub activity includes contributions to **private repositories**.
+My work includes contributions to **private repositories**.
+Public projects and technical examples will be linked here when available.
 
-Public projects and technical examples will be featured here as they become
-available to share.
+### 🌳 Development Focus
+
+```mermaid
+flowchart TD
+    ROOT["👨‍💻 Development Focus"]
+
+    ROOT --> WEB["🌐 Full Stack Applications"]
+    ROOT --> BACK["⚙️ Backend & Integrations"]
+    ROOT --> AI["🧠 Python & Machine Learning"]
+    ROOT --> OPS["☁️ Cloud & Delivery"]
+
+    WEB --> UI["React / Angular"]
+    WEB --> UX["Responsive Interfaces"]
+
+    BACK --> JAVA["Java / Spring Boot"]
+    BACK --> PY["Python / Django"]
+    BACK --> DATA["SQL / NoSQL"]
+
+    AI --> ML["Data Preparation & Modelling"]
+    AI --> MCP["AI Tooling / MCP"]
+
+    OPS --> CLOUD["AWS / Azure"]
+    OPS --> BUILD["Maven / Gradle / Jenkins"]
+
+    classDef root fill:#1e3a5f,stroke:#38bdf8,color:#ffffff,stroke-width:2px;
+    classDef branch fill:#0f172a,stroke:#64748b,color:#e2e8f0;
+
+    class ROOT root;
+    class WEB,BACK,AI,OPS,UI,UX,JAVA,PY,DATA,ML,MCP,CLOUD,BUILD branch;
+```
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1800&color=34D399&center=true&vCenter=true&width=650&lines=Learning+Through+Building;Improving+Through+Iteration;Recent+GitHub+Contribution+Activity" alt="Animated contribution section introduction" />
+
+<a href="https://github.com/abhinav-sindhuja?tab=overview">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhinav-sindhuja&bg_color=0d1117&color=94a3b8&line=38bdf8&point=34d399&area=true&hide_border=true" width="100%" alt="Graph of recent daily GitHub contributions" />
+</a>
+
+[View my contribution calendar and activity on GitHub →](https://github.com/abhinav-sindhuja?tab=overview)
+
+</div>
 
 ## 🌱 Learning & Exploration
 
