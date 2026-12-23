@@ -251,11 +251,53 @@ flowchart TD
 
 ## 🌱 Learning & Exploration
 
-- Application architecture and system design.
-- Cloud infrastructure and application delivery.
-- Database performance and API reliability.
-- Machine learning and practical AI integrations.
-- Developer workflows with MCP.
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1500&color=34D399&center=true&vCenter=true&width=700&lines=Exploring+Ideas.+Building+Understanding.;System+Design+%7C+Cloud+%7C+AI;Learning+Through+Practical+Experiments." alt="Animated introduction to learning and exploration" />
+
+</div>
+
+I deepen my understanding through practical experiments, technical reading,
+and applying what I learn to software development.
+
+```mermaid
+flowchart TD
+    ROOT["🌱 Learning & Exploration"]
+
+    ROOT --> ARCH["🏗️ System Design"]
+    ROOT --> CLOUD["☁️ Cloud Engineering"]
+    ROOT --> AI["🧠 AI & Machine Learning"]
+    ROOT --> QUALITY["🔍 Software Quality"]
+
+    ARCH --> DESIGN["Application Architecture"]
+    ARCH --> RELIABILITY["Distributed Systems & Reliability"]
+
+    CLOUD --> PLATFORMS["AWS & Microsoft Azure"]
+    CLOUD --> DELIVERY["Deployment & Observability"]
+
+    AI --> ML["Python & Model Evaluation"]
+    AI --> TOOLS["AI Integrations & MCP"]
+
+    QUALITY --> TEST["Testing & Maintainability"]
+    QUALITY --> PERF["API & Database Performance"]
+
+    classDef root fill:#064e3b,stroke:#34d399,color:#ffffff,stroke-width:2px;
+    classDef topic fill:#0f172a,stroke:#38bdf8,color:#e2e8f0,stroke-width:1.5px;
+    classDef detail fill:#0f172a,stroke:#64748b,color:#cbd5e1;
+
+    class ROOT root;
+    class ARCH,CLOUD,AI,QUALITY topic;
+    class DESIGN,RELIABILITY,PLATFORMS,DELIVERY,ML,TOOLS,TEST,PERF detail;
+```
+
+### 🔬 How I Learn
+
+- 🛠️ **Build:** Create small experiments around a specific question.
+- 📖 **Understand:** Read documentation and examine design trade-offs.
+- 🧪 **Evaluate:** Test behaviour, measure results, and investigate failures.
+- 📝 **Reflect:** Document findings and apply useful lessons.
+
+> 💡 My goal is to turn new knowledge into better engineering decisions.
 
 ## 🤝 Let's Connect
 
