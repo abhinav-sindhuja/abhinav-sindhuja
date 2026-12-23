@@ -245,7 +245,7 @@ flowchart TD
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhinav-sindhuja&bg_color=0d1117&color=94a3b8&line=38bdf8&point=34d399&area=true&hide_border=true" width="100%" alt="Graph of recent daily GitHub contributions" />
 </a>
 
-[View my contribution calendar and activity on GitHub →](https://github.com/abhinav-sindhuja?tab=overview)
+[![GitHub Contribution Activity](https://github-readme-activity-graph.vercel.app/graph?username=abhinav-sindhuja&theme=github-compact&hide_border=true)](https://github.com/abhinav-sindhuja?tab=overview)
 
 </div>
 
@@ -305,6 +305,7 @@ Interested in discussing **full stack development, Java ecosystems,
 cloud platforms, or AI integrations**?
 
 Explore my work and contribution activity on
+[![Contribution Activity](https://img.shields.io/badge/View_Contribution_Activity-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinav-sindhuja?tab=overview)
 [GitHub](https://github.com/abhinav-sindhuja).
 
 ---
